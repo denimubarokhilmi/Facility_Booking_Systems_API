@@ -1,0 +1,57 @@
+{
+  "room": [
+    {
+      "id_room": "RG002",
+      "name": "Laboratorium Komputers",
+      "type": "room",
+      "desc": "KAPASITAS 40 ORANG, AC AKTIF",
+      "room_type": "Laboratorium",
+      "location": "Gedung B Lantai 2",
+      "quantity_available": "1",
+      "status": {
+        "available": true
+      },
+      "image": "1768684075625-914486048.jpg"
+    },
+    {
+      "id_room": "RG003",
+      "status": {
+        "available": true,
+        "pending": true,
+        "approved": false
+      },
+      "image": "1768491292788-129470656.jpeg",
+      "type": "room",
+      "name": "test",
+      "quantity_available": "1",
+      "desc": "dasd"
+    }
+  ],
+  "facility": [
+    {
+      "id_facility": "FS001",
+      "name": "Proyektor Epson",
+      "category": "Elektronik",
+      "type": "facility",
+      "desc": "TIDAK BISA DIPINJAM UNTUK ACARA LUAR KAMPUS",
+      "location": "Gudang Fasilitas",
+      "quantity_available": "502",
+      "condition": "baik",
+      "status": {
+        "available": true
+      },
+      "image": "1768725852541-982167575.png"
+    },
+    {
+      "id_facility": "FS002",
+      "status": {
+        "available": true
+      },
+      "image": "1768722999950-422960819.jpg",
+      "name": "kasurr",
+      "quantity_available": "30",
+      "desc": "kasur empuk nyaman",
+      "type": "facility"
+    }
+  ]
+}
